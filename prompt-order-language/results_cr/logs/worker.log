@@ -1,0 +1,570 @@
+[22:12:00] gpu2/w2 exit
+[22:12:00] gpu2/w1 exit
+[22:12:00] gpu1/w1 start 1001_tr_raster_42
+[22:12:00] gpu0/w1 start 1002_tr_pfirst_42
+[22:12:00] gpu1/w2 start 1003_tr_pshuf_42
+[22:12:00] gpu0/w2 start 1004_tr_pshufc_42
+[22:23:18] gpu1/w1 done 1001_tr_raster_42 rc=0
+[22:23:18] gpu1/w1 start 1005_tr_plast_42
+[22:23:18] gpu1/w2 done 1003_tr_pshuf_42 rc=0
+[22:23:18] gpu1/w2 start 1006_tr_pshufl_42
+[22:23:22] gpu0/w2 done 1004_tr_pshufc_42 rc=0
+[22:23:22] gpu0/w2 start 1007_tr_pshuflc_42
+[22:23:22] gpu0/w1 done 1002_tr_pfirst_42 rc=0
+[22:23:22] gpu0/w1 start 1008_tr_raster_43
+[22:34:27] gpu1/w2 done 1006_tr_pshufl_42 rc=0
+[22:34:27] gpu1/w2 start 1009_tr_pfirst_43
+[22:34:27] gpu1/w1 done 1005_tr_plast_42 rc=0
+[22:34:27] gpu1/w1 start 1010_tr_pshuf_43
+[22:34:36] gpu0/w1 done 1008_tr_raster_43 rc=0
+[22:34:36] gpu0/w1 start 1011_tr_pshufc_43
+[22:34:36] gpu0/w2 done 1007_tr_pshuflc_42 rc=0
+[22:34:36] gpu0/w2 start 1012_tr_plast_43
+[22:45:36] gpu1/w2 done 1009_tr_pfirst_43 rc=0
+[22:45:36] gpu1/w2 start 1013_tr_pshufl_43
+[22:45:36] gpu1/w1 done 1010_tr_pshuf_43 rc=0
+[22:45:36] gpu1/w1 start 1014_tr_pshuflc_43
+[22:45:50] gpu0/w1 done 1011_tr_pshufc_43 rc=0
+[22:45:50] gpu0/w1 start 1015_tr_raster_44
+[22:45:50] gpu0/w2 done 1012_tr_plast_43 rc=0
+[22:45:50] gpu0/w2 start 1016_tr_pfirst_44
+[22:56:45] gpu1/w1 done 1014_tr_pshuflc_43 rc=0
+[22:56:45] gpu1/w1 start 1017_tr_pshuf_44
+[22:56:45] gpu1/w2 done 1013_tr_pshufl_43 rc=0
+[22:56:45] gpu1/w2 start 1018_tr_pshufc_44
+[22:57:03] gpu0/w1 done 1015_tr_raster_44 rc=0
+[22:57:03] gpu0/w1 start 1019_tr_plast_44
+[22:57:03] gpu0/w2 done 1016_tr_pfirst_44 rc=0
+[22:57:03] gpu0/w2 start 1020_tr_pshufl_44
+[23:07:53] gpu1/w1 done 1017_tr_pshuf_44 rc=0
+[23:07:53] gpu1/w1 start 1021_tr_pshuflc_44
+[23:07:53] gpu1/w2 done 1018_tr_pshufc_44 rc=0
+[23:07:53] gpu1/w2 start 1022_tr_ml_en_42
+[23:08:16] gpu0/w1 done 1019_tr_plast_44 rc=0
+[23:08:16] gpu0/w1 start 1023_tr_ml_mixed_42
+[23:08:16] gpu0/w2 done 1020_tr_pshufl_44 rc=0
+[23:08:16] gpu0/w2 start 1024_tr_ml_null_42
+[23:19:05] gpu1/w1 done 1021_tr_pshuflc_44 rc=0
+[23:19:05] gpu1/w1 start 1025_tr_ml_en_43
+[23:19:07] gpu1/w2 done 1022_tr_ml_en_42 rc=0
+[23:19:07] gpu1/w2 start 1026_tr_ml_mixed_43
+[23:19:41] gpu0/w1 done 1023_tr_ml_mixed_42 rc=0
+[23:19:41] gpu0/w1 start 1027_tr_ml_null_43
+[23:19:41] gpu0/w2 done 1024_tr_ml_null_42 rc=0
+[23:19:41] gpu0/w2 start 1028_tr_ml_en_44
+[23:30:22] gpu1/w1 done 1025_tr_ml_en_43 rc=0
+[23:30:23] gpu1/w1 start 1029_tr_ml_mixed_44
+[23:30:24] gpu1/w2 done 1026_tr_ml_mixed_43 rc=0
+[23:30:24] gpu1/w2 start 1030_tr_ml_null_44
+[23:31:08] gpu0/w2 done 1028_tr_ml_en_44 rc=0
+[23:31:08] gpu0/w2 start 1031_tr_ml_en_disj_42
+[23:31:08] gpu0/w1 done 1027_tr_ml_null_43 rc=0
+[23:31:08] gpu0/w1 start 1032_tr_ml_mixed_disj_42
+[23:37:05] gpu0/w2 done 1031_tr_ml_en_disj_42 rc=0
+[23:37:05] gpu0/w2 start 1033_tr_ml_en_disj_43
+[23:37:05] gpu0/w1 done 1032_tr_ml_mixed_disj_42 rc=0
+[23:37:05] gpu0/w1 start 1034_tr_ml_mixed_disj_43
+[23:41:40] gpu1/w1 done 1029_tr_ml_mixed_44 rc=0
+[23:41:40] gpu1/w1 start 1035_tr_ml_en_disj_44
+[23:41:41] gpu1/w2 done 1030_tr_ml_null_44 rc=0
+[23:41:41] gpu1/w2 start 1036_tr_ml_mixed_disj_44
+[23:43:02] gpu0/w2 done 1033_tr_ml_en_disj_43 rc=0
+[23:43:02] gpu0/w2 start 2001_ev_raster_42_T1
+[23:43:02] gpu0/w1 done 1034_tr_ml_mixed_disj_43 rc=0
+[23:43:02] gpu0/w1 start 2002_ev_raster_42_T07
+[23:43:54] gpu0/w1 done 2002_ev_raster_42_T07 rc=1
+[23:43:54] gpu0/w1 start 2003_ev_pfirst_42_T1
+[23:44:36] gpu0/w1 done 2003_ev_pfirst_42_T1 rc=1
+[23:44:37] gpu0/w1 start 2004_ev_pfirst_42_T07
+[23:45:17] gpu0/w1 done 2004_ev_pfirst_42_T07 rc=1
+[23:45:19] gpu0/w1 start 2005_ev_pshuf_42_T1
+[23:45:59] gpu0/w1 done 2005_ev_pshuf_42_T1 rc=1
+[23:46:00] gpu0/w1 start 2006_ev_pshuf_42_T07
+[23:47:00] gpu0/w1 done 2006_ev_pshuf_42_T07 rc=1
+[23:47:00] gpu0/w1 start 2002_ev_raster_42_T07
+[23:47:21] gpu0/w2 done 2001_ev_raster_42_T1 rc=0
+[23:47:21] gpu0/w2 start 2002_ev_raster_42_T07
+[23:47:33] gpu1/w1 done 1035_tr_ml_en_disj_44 rc=0
+[23:47:33] gpu1/w1 start 2003_ev_pfirst_42_T1
+[23:47:35] gpu1/w2 done 1036_tr_ml_mixed_disj_44 rc=0
+[23:47:35] gpu1/w2 start 2004_ev_pfirst_42_T07
+[23:52:53] gpu1/w1 done 2003_ev_pfirst_42_T1 rc=0
+[23:52:53] gpu1/w1 start 2005_ev_pshuf_42_T1
+[23:52:54] gpu0/w1 done 2002_ev_raster_42_T07 rc=0
+[23:52:54] gpu0/w1 start 2006_ev_pshuf_42_T07
+[23:58:13] gpu0/w2 done 2002_ev_raster_42_T07 rc=0
+[23:58:13] gpu0/w2 start 2007_ev_pshufc_42_T1
+[23:58:13] gpu1/w2 done 2004_ev_pfirst_42_T07 rc=0
+[23:58:13] gpu1/w2 start 2008_ev_pshufc_42_T07
+[00:03:34] gpu1/w1 done 2005_ev_pshuf_42_T1 rc=0
+[00:03:34] gpu1/w1 start 2009_ev_plast_42_T1
+[00:03:34] gpu0/w1 done 2006_ev_pshuf_42_T07 rc=0
+[00:03:34] gpu0/w1 start 2010_ev_plast_42_T07
+[00:08:39] gpu0/w2 done 2007_ev_pshufc_42_T1 rc=0
+[00:08:39] gpu0/w2 start 2011_ev_pshufl_42_T1
+[00:08:41] gpu1/w2 done 2008_ev_pshufc_42_T07 rc=0
+[00:08:41] gpu1/w2 start 2012_ev_pshufl_42_T07
+[00:13:37] gpu1/w1 done 2009_ev_plast_42_T1 rc=0
+[00:13:38] gpu1/w1 start 2013_ev_pshuflc_42_T1
+[00:13:38] gpu0/w1 done 2010_ev_plast_42_T07 rc=0
+[00:13:38] gpu0/w1 start 2014_ev_pshuflc_42_T07
+[00:18:45] gpu0/w2 done 2011_ev_pshufl_42_T1 rc=0
+[00:18:45] gpu0/w2 start 2015_ev_raster_43_T1
+[00:18:46] gpu1/w2 done 2012_ev_pshufl_42_T07 rc=0
+[00:18:46] gpu1/w2 start 2016_ev_raster_43_T07
+[00:23:40] gpu1/w1 done 2013_ev_pshuflc_42_T1 rc=0
+[00:23:41] gpu1/w1 start 2017_ev_pfirst_43_T1
+[00:23:43] gpu0/w1 done 2014_ev_pshuflc_42_T07 rc=0
+[00:23:43] gpu0/w1 start 2018_ev_pfirst_43_T07
+[00:28:36] gpu1/w2 done 2016_ev_raster_43_T07 rc=0
+[00:28:36] gpu1/w2 start 2019_ev_pshuf_43_T1
+[00:28:41] gpu0/w2 done 2015_ev_raster_43_T1 rc=0
+[00:28:41] gpu0/w2 start 2020_ev_pshuf_43_T07
+[00:33:35] gpu1/w1 done 2017_ev_pfirst_43_T1 rc=0
+[00:33:35] gpu1/w1 start 2021_ev_pshufc_43_T1
+[00:33:36] gpu0/w1 done 2018_ev_pfirst_43_T07 rc=0
+[00:33:36] gpu0/w1 start 2022_ev_pshufc_43_T07
+[00:38:35] gpu0/w2 done 2020_ev_pshuf_43_T07 rc=0
+[00:38:35] gpu0/w2 start 2023_ev_plast_43_T1
+[00:38:36] gpu1/w2 done 2019_ev_pshuf_43_T1 rc=0
+[00:38:36] gpu1/w2 start 2024_ev_plast_43_T07
+[00:43:38] gpu0/w1 done 2022_ev_pshufc_43_T07 rc=0
+[00:43:38] gpu0/w1 start 2025_ev_pshufl_43_T1
+[00:43:39] gpu1/w1 done 2021_ev_pshufc_43_T1 rc=0
+[00:43:39] gpu1/w1 start 2026_ev_pshufl_43_T07
+[00:48:32] gpu0/w2 done 2023_ev_plast_43_T1 rc=0
+[00:48:32] gpu0/w2 start 2027_ev_pshuflc_43_T1
+[00:48:35] gpu1/w2 done 2024_ev_plast_43_T07 rc=0
+[00:48:35] gpu1/w2 start 2028_ev_pshuflc_43_T07
+[00:53:32] gpu0/w1 done 2025_ev_pshufl_43_T1 rc=0
+[00:53:32] gpu0/w1 start 2029_ev_raster_44_T1
+[00:53:34] gpu1/w1 done 2026_ev_pshufl_43_T07 rc=0
+[00:53:34] gpu1/w1 start 2030_ev_raster_44_T07
+[00:58:42] gpu1/w2 done 2028_ev_pshuflc_43_T07 rc=0
+[00:58:42] gpu1/w2 start 2031_ev_pfirst_44_T1
+[00:58:43] gpu0/w2 done 2027_ev_pshuflc_43_T1 rc=0
+[00:58:43] gpu0/w2 start 2032_ev_pfirst_44_T07
+[01:03:40] gpu1/w1 done 2030_ev_raster_44_T07 rc=0
+[01:03:40] gpu1/w1 start 2033_ev_pshuf_44_T1
+[01:03:41] gpu0/w1 done 2029_ev_raster_44_T1 rc=0
+[01:03:41] gpu0/w1 start 2034_ev_pshuf_44_T07
+[01:08:29] gpu1/w2 done 2031_ev_pfirst_44_T1 rc=0
+[01:08:29] gpu1/w2 start 2035_ev_pshufc_44_T1
+[01:08:35] gpu0/w2 done 2032_ev_pfirst_44_T07 rc=0
+[01:08:35] gpu0/w2 start 2036_ev_pshufc_44_T07
+[01:12:20] gpu1/w1 done 2033_ev_pshuf_44_T1 rc=0
+[01:12:20] gpu1/w1 start 2037_ev_plast_44_T1
+[01:12:33] gpu0/w1 done 2034_ev_pshuf_44_T07 rc=0
+[01:12:33] gpu0/w1 start 2038_ev_plast_44_T07
+[01:15:26] gpu1/w2 done 2035_ev_pshufc_44_T1 rc=0
+[01:15:26] gpu1/w2 start 2039_ev_pshufl_44_T1
+[01:15:51] gpu0/w2 done 2036_ev_pshufc_44_T07 rc=0
+[01:15:51] gpu0/w2 start 2040_ev_pshufl_44_T07
+[01:17:33] gpu1/w1 done 2037_ev_plast_44_T1 rc=0
+[01:17:33] gpu1/w1 start 2041_ev_pshuflc_44_T1
+[01:18:13] gpu0/w1 done 2038_ev_plast_44_T07 rc=0
+[01:18:13] gpu0/w1 start 2042_ev_pshuflc_44_T07
+[01:19:28] gpu1/w2 done 2039_ev_pshufl_44_T1 rc=0
+[01:19:29] gpu1/w2 start 3001_ml_en_t1_42
+[01:20:31] gpu0/w2 done 2040_ev_pshufl_44_T07 rc=0
+[01:20:32] gpu0/w2 start 3002_ml_en_m3_42
+[01:21:34] gpu1/w1 done 2041_ev_pshuflc_44_T1 rc=0
+[01:21:36] gpu1/w1 start 3003_ml_mixed_t1_42
+[01:22:38] gpu0/w1 done 2042_ev_pshuflc_44_T07 rc=0
+[01:22:41] gpu0/w1 start 3004_ml_en_shuf_42
+[01:25:24] gpu2/w1 start 3005_ml_null_42
+[01:25:24] gpu2/w2 start 3006_ml_en_unseen_42
+[01:31:03] gpu0/w2 done 3002_ml_en_m3_42 rc=0
+[01:31:03] gpu0/w2 start 3007_ml_en_m3unseen_42
+[01:31:09] gpu1/w2 done 3001_ml_en_t1_42 rc=0
+[01:31:09] gpu1/w2 start 3008_ml_mixed_unseen_42
+[01:31:20] gpu2/w1 done 3005_ml_null_42 rc=0
+[01:31:21] gpu2/w1 start 3009_ml_en_t1_43
+[01:34:47] gpu2/w2 done 3006_ml_en_unseen_42 rc=0
+[01:34:49] gpu2/w2 start 3010_ml_en_m3_43
+[01:36:18] gpu0/w1 done 3004_ml_en_shuf_42 rc=0
+[01:36:21] gpu0/w1 start 3011_ml_mixed_t1_43
+[01:38:41] gpu0/w2 done 3007_ml_en_m3unseen_42 rc=0
+[01:38:42] gpu0/w2 start 3012_ml_en_shuf_43
+[01:45:09] gpu1/w1 done 3003_ml_mixed_t1_42 rc=0
+[01:45:09] gpu1/w1 start 3013_ml_null_43
+[01:48:40] gpu1/w2 done 3008_ml_mixed_unseen_42 rc=0
+[01:48:43] gpu1/w2 start 3014_ml_en_unseen_43
+[01:50:10] gpu2/w1 done 3009_ml_en_t1_43 rc=0
+[01:50:11] gpu2/w1 start 3015_ml_en_m3unseen_43
+[01:53:15] gpu1/w1 done 3013_ml_null_43 rc=0
+[01:53:17] gpu1/w1 start 3016_ml_mixed_unseen_43
+[01:55:10] gpu0/w1 done 3011_ml_mixed_t1_43 rc=0
+[01:55:10] gpu0/w1 start 3017_ml_en_t1_44
+[01:56:54] gpu1/w2 done 3014_ml_en_unseen_43 rc=0
+[01:56:57] gpu1/w2 start 3018_ml_en_m3_44
+[02:00:25] gpu0/w2 done 3012_ml_en_shuf_43 rc=0
+[02:00:26] gpu0/w2 start 3019_ml_mixed_t1_44
+[02:00:26] gpu2/w2 done 3010_ml_en_m3_43 rc=0
+[02:00:27] gpu2/w2 start 3020_ml_en_shuf_44
+[02:00:36] gpu1/w1 done 3016_ml_mixed_unseen_43 rc=0
+[02:00:36] gpu1/w1 start 3021_ml_null_44
+[02:02:40] gpu2/w1 done 3015_ml_en_m3unseen_43 rc=0
+[02:02:43] gpu2/w1 start 3022_ml_en_unseen_44
+[02:07:03] gpu2/w2 done 3020_ml_en_shuf_44 rc=0
+[02:07:04] gpu2/w2 start 3023_ml_en_m3unseen_44
+[02:11:06] gpu2/w1 done 3022_ml_en_unseen_44 rc=0
+[02:11:06] gpu2/w1 start 3024_ml_mixed_unseen_44
+[02:11:12] gpu1/w2 done 3018_ml_en_m3_44 rc=0
+[02:11:13] gpu1/w2 start 3501_disj_en_t1_42
+[02:13:32] gpu2/w2 done 3023_ml_en_m3unseen_44 rc=0
+[02:13:35] gpu2/w2 start 3502_disj_en_m3_42
+[02:16:42] gpu0/w1 done 3017_ml_en_t1_44 rc=0
+[02:16:43] gpu0/w1 start 3503_disj_mixed_t1_42
+[02:16:47] gpu1/w1 done 3021_ml_null_44 rc=0
+[02:16:47] gpu1/w1 start 3504_disj_en_t1_43
+[02:17:33] gpu2/w1 done 3024_ml_mixed_unseen_44 rc=0
+[02:17:34] gpu2/w1 start 3505_disj_en_m3_43
+[02:29:19] gpu2/w2 done 3502_disj_en_m3_42 rc=0
+[02:29:19] gpu2/w2 start 3506_disj_mixed_t1_43
+[02:34:50] gpu1/w2 done 3501_disj_en_t1_42 rc=0
+[02:34:50] gpu1/w2 start 3507_disj_en_t1_44
+[02:35:25] gpu0/w2 done 3019_ml_mixed_t1_44 rc=0
+[02:35:26] gpu0/w2 start 3508_disj_en_m3_44
+[02:41:16] gpu2/w1 done 3505_disj_en_m3_43 rc=0
+[02:41:16] gpu2/w1 start 3509_disj_mixed_t1_44
+[02:52:43] gpu0/w1 done 3503_disj_mixed_t1_42 rc=0
+[02:52:44] gpu0/w1 start 4001_val_f04_42
+[02:53:21] gpu1/w1 done 3504_disj_en_t1_43 rc=0
+[02:53:21] gpu1/w1 start 4002_val_f05_42
+[02:59:20] gpu2/w2 done 3506_disj_mixed_t1_43 rc=0
+[02:59:21] gpu2/w2 start 4003_val_f06_42
+[03:02:37] gpu0/w2 done 3508_disj_en_m3_44 rc=0
+[03:02:40] gpu0/w2 start 4004_val_f07_42
+[03:11:25] gpu1/w2 done 3507_disj_en_t1_44 rc=0
+[03:11:25] gpu1/w2 start 4005_val_f08_42
+[03:15:31] gpu0/w1 done 4001_val_f04_42 rc=0
+[03:15:34] gpu0/w1 start 4006_val_f09_42
+[03:17:07] gpu2/w1 done 3509_disj_mixed_t1_44 rc=0
+[03:17:09] gpu2/w1 start 4007_val_f10_42
+[03:27:20] gpu1/w1 done 4002_val_f05_42 rc=0
+[03:27:21] gpu1/w1 start 4008_val_aA_42
+[03:28:29] gpu0/w2 done 4004_val_f07_42 rc=0
+[03:28:33] gpu0/w2 start 4009_val_aB_42
+[03:32:55] gpu2/w2 done 4003_val_f06_42 rc=0
+[03:32:55] gpu2/w2 start 4010_val_aC_42
+[03:43:57] gpu1/w2 done 4005_val_f08_42 rc=0
+[03:43:57] gpu1/w2 start 4011_val_a1.0_0.1_42
+[03:43:58] gpu0/w1 done 4006_val_f09_42 rc=0
+[03:43:59] gpu0/w1 start 4012_val_a2.5_0.1_42
+[03:49:25] gpu2/w1 done 4007_val_f10_42 rc=0
+[03:49:26] gpu2/w1 start 4013_val_a1.0_0.2_42
+[03:53:51] gpu2/w2 done 4010_val_aC_42 rc=0
+[03:53:52] gpu2/w2 start 4014_val_a2.5_0.2_42
+[03:58:06] gpu0/w2 done 4009_val_aB_42 rc=0
+[03:58:06] gpu0/w2 start 4015_val_a1.0_0.3_42
+[03:58:11] gpu1/w1 done 4008_val_aA_42 rc=0
+[03:58:11] gpu1/w1 start 4016_val_a2.5_0.3_42
+[03:58:24] gpu2/w1 done 4013_val_a1.0_0.2_42 rc=0
+[03:58:24] gpu2/w1 start 4017_val_a1.0_0.4_42
+[04:00:57] gpu0/w1 done 4012_val_a2.5_0.1_42 rc=0
+[04:00:57] gpu0/w1 start 4018_val_a2.5_0.2_1.5_42
+[04:01:02] gpu1/w2 done 4011_val_a1.0_0.1_42 rc=0
+[04:01:02] gpu1/w2 start 4019_val_a2.5_0.2_6_42
+[04:01:16] gpu2/w2 done 4014_val_a2.5_0.2_42 rc=0
+[04:01:16] gpu2/w2 start 4020_val_a1.0_0.2_1.5_42
+[04:03:49] gpu0/w2 done 4015_val_a1.0_0.3_42 rc=0
+[04:03:49] gpu0/w2 start 4021_val_a1.0_0.2_6_42
+[04:03:53] gpu1/w1 done 4016_val_a2.5_0.3_42 rc=0
+[04:03:53] gpu1/w1 start 4022_val_f04_43
+[04:04:08] gpu2/w1 done 4017_val_a1.0_0.4_42 rc=0
+[04:04:09] gpu2/w1 start 4023_val_f05_43
+[04:06:41] gpu0/w1 done 4018_val_a2.5_0.2_1.5_42 rc=0
+[04:06:41] gpu0/w1 start 4024_val_f06_43
+[04:06:45] gpu1/w2 done 4019_val_a2.5_0.2_6_42 rc=0
+[04:06:46] gpu1/w2 start 4025_val_f07_43
+[04:07:02] gpu2/w2 done 4020_val_a1.0_0.2_1.5_42 rc=0
+[04:07:02] gpu2/w2 start 4026_val_f08_43
+[04:09:33] gpu0/w2 done 4021_val_a1.0_0.2_6_42 rc=0
+[04:09:34] gpu0/w2 start 4027_val_f09_43
+[04:09:37] gpu1/w1 done 4022_val_f04_43 rc=0
+[04:09:38] gpu1/w1 start 4028_val_f10_43
+[04:09:55] gpu2/w1 done 4023_val_f05_43 rc=0
+[04:09:56] gpu2/w1 start 4029_val_aA_43
+[04:12:27] gpu0/w1 done 4024_val_f06_43 rc=0
+[04:12:27] gpu0/w1 start 4030_val_aB_43
+[04:12:30] gpu1/w2 done 4025_val_f07_43 rc=0
+[04:12:30] gpu1/w2 start 4031_val_aC_43
+[04:12:49] gpu2/w2 done 4026_val_f08_43 rc=0
+[04:12:50] gpu2/w2 start 4032_val_a1.0_0.1_43
+[04:15:20] gpu0/w2 done 4027_val_f09_43 rc=0
+[04:15:20] gpu0/w2 start 4033_val_a2.5_0.1_43
+[04:15:23] gpu1/w1 done 4028_val_f10_43 rc=0
+[04:15:23] gpu1/w1 start 4034_val_a1.0_0.2_43
+[04:15:43] gpu2/w1 done 4029_val_aA_43 rc=0
+[04:15:43] gpu2/w1 start 4035_val_a2.5_0.2_43
+[04:18:11] gpu0/w1 done 4030_val_aB_43 rc=0
+[04:18:12] gpu0/w1 start 4036_val_a1.0_0.3_43
+[04:18:13] gpu1/w2 done 4031_val_aC_43 rc=0
+[04:18:14] gpu1/w2 start 4037_val_a2.5_0.3_43
+[04:18:35] gpu2/w2 done 4032_val_a1.0_0.1_43 rc=0
+[04:18:35] gpu2/w2 start 4038_val_a1.0_0.4_43
+[04:21:05] gpu0/w2 done 4033_val_a2.5_0.1_43 rc=0
+[04:21:06] gpu0/w2 start 4039_val_a2.5_0.2_1.5_43
+[04:21:06] gpu1/w1 done 4034_val_a1.0_0.2_43 rc=0
+[04:21:07] gpu1/w1 start 4040_val_a2.5_0.2_6_43
+[04:21:29] gpu2/w1 done 4035_val_a2.5_0.2_43 rc=0
+[04:21:29] gpu2/w1 start 4041_val_a1.0_0.2_1.5_43
+[04:23:59] gpu1/w2 done 4037_val_a2.5_0.3_43 rc=0
+[04:23:59] gpu1/w2 start 4042_val_a1.0_0.2_6_43
+[04:23:59] gpu0/w1 done 4036_val_a1.0_0.3_43 rc=0
+[04:24:00] gpu0/w1 start 4043_val_f04_44
+[04:24:22] gpu2/w2 done 4038_val_a1.0_0.4_43 rc=0
+[04:24:23] gpu2/w2 start 4044_val_f05_44
+[04:26:50] gpu1/w1 done 4040_val_a2.5_0.2_6_43 rc=0
+[04:26:51] gpu1/w1 start 4045_val_f06_44
+[04:26:51] gpu0/w2 done 4039_val_a2.5_0.2_1.5_43 rc=0
+[04:26:51] gpu0/w2 start 4046_val_f07_44
+[04:27:14] gpu2/w1 done 4041_val_a1.0_0.2_1.5_43 rc=0
+[04:27:15] gpu2/w1 start 4047_val_f08_44
+[04:29:44] gpu1/w2 done 4042_val_a1.0_0.2_6_43 rc=0
+[04:29:45] gpu1/w2 start 4048_val_f09_44
+[04:29:45] gpu0/w1 done 4043_val_f04_44 rc=0
+[04:29:46] gpu0/w1 start 4049_val_f10_44
+[04:30:08] gpu2/w2 done 4044_val_f05_44 rc=0
+[04:30:09] gpu2/w2 start 4050_val_aA_44
+[04:32:39] gpu1/w1 done 4045_val_f06_44 rc=0
+[04:32:39] gpu1/w1 start 4051_val_aB_44
+[04:32:39] gpu0/w2 done 4046_val_f07_44 rc=0
+[04:32:40] gpu0/w2 start 4052_val_aC_44
+[04:33:02] gpu2/w1 done 4047_val_f08_44 rc=0
+[04:33:02] gpu2/w1 start 4053_val_a1.0_0.1_44
+[04:35:33] gpu1/w2 done 4048_val_f09_44 rc=0
+[04:35:33] gpu1/w2 start 4054_val_a2.5_0.1_44
+[04:35:34] gpu0/w1 done 4049_val_f10_44 rc=0
+[04:35:35] gpu0/w1 start 4055_val_a1.0_0.2_44
+[04:35:56] gpu2/w2 done 4050_val_aA_44 rc=0
+[04:35:56] gpu2/w2 start 4056_val_a2.5_0.2_44
+[04:38:26] gpu1/w1 done 4051_val_aB_44 rc=0
+[04:38:27] gpu1/w1 start 4057_val_a1.0_0.3_44
+[04:38:28] gpu0/w2 done 4052_val_aC_44 rc=0
+[04:38:28] gpu0/w2 start 4058_val_a2.5_0.3_44
+[04:38:50] gpu2/w1 done 4053_val_a1.0_0.1_44 rc=0
+[04:38:50] gpu2/w1 start 4059_val_a1.0_0.4_44
+[04:41:20] gpu1/w2 done 4054_val_a2.5_0.1_44 rc=0
+[04:41:21] gpu1/w2 start 4060_val_a2.5_0.2_1.5_44
+[04:41:22] gpu0/w1 done 4055_val_a1.0_0.2_44 rc=0
+[04:41:22] gpu0/w1 start 4061_val_a2.5_0.2_6_44
+[04:41:44] gpu2/w2 done 4056_val_a2.5_0.2_44 rc=0
+[04:41:44] gpu2/w2 start 4062_val_a1.0_0.2_1.5_44
+[04:44:13] gpu1/w1 done 4057_val_a1.0_0.3_44 rc=0
+[04:44:14] gpu1/w1 start 4063_val_a1.0_0.2_6_44
+[04:44:14] gpu0/w2 done 4058_val_a2.5_0.3_44 rc=0
+[04:44:15] gpu0/w2 start 4900_select
+[04:44:38] gpu2/w1 done 4059_val_a1.0_0.4_44 rc=0
+[04:44:38] gpu2/w1 start 6001_ev_raster_42_T05
+[04:47:05] gpu1/w2 done 4060_val_a2.5_0.2_1.5_44 rc=0
+[04:47:06] gpu1/w2 start 6002_ev_raster_42_T06
+[04:47:08] gpu0/w1 done 4061_val_a2.5_0.2_6_44 rc=0
+[04:47:08] gpu0/w1 start 6003_ev_raster_42_T08
+[04:47:32] gpu2/w2 done 4062_val_a1.0_0.2_1.5_44 rc=0
+[04:47:32] gpu2/w2 start 6004_val_raster_42_T05
+[04:48:45] gpu0/w1 done 6003_ev_raster_42_T08 rc=0
+[04:48:46] gpu0/w1 start 6005_val_raster_42_T06
+[04:49:09] gpu2/w1 done 6001_ev_raster_42_T05 rc=0
+[04:49:10] gpu2/w1 start 6006_val_raster_42_T07
+[04:49:57] gpu1/w1 done 4063_val_a1.0_0.2_6_44 rc=0
+[04:49:57] gpu1/w1 start 6007_val_raster_42_T08
+[04:50:15] gpu0/w2 done 4900_select rc=0
+[04:50:16] gpu0/w2 start 5001_conf_cfixcr_42
+[04:50:22] gpu0/w1 done 6005_val_raster_42_T06 rc=0
+[04:50:23] gpu0/w1 start 5002_conf_cadacr_42
+[04:50:47] gpu2/w2 done 6004_val_raster_42_T05 rc=0
+[04:50:47] gpu2/w2 start 5003_conf_cfixcr_43
+[04:51:34] gpu1/w2 done 6002_ev_raster_42_T06 rc=0
+[04:51:34] gpu1/w2 start 5004_conf_cadacr_43
+[04:52:25] gpu2/w1 done 6006_val_raster_42_T07 rc=0
+[04:52:25] gpu2/w1 start 5005_conf_cfixcr_44
+[04:53:11] gpu1/w1 done 6007_val_raster_42_T08 rc=0
+[04:53:11] gpu1/w1 start 5006_conf_cadacr_44
+[04:55:02] gpu0/w2 done 5001_conf_cfixcr_42 rc=0
+[04:55:03] gpu0/w2 start 5100_boot
+[04:57:07] gpu2/w2 done 5003_conf_cfixcr_43 rc=0
+[04:57:08] gpu2/w2 start 6008_val_raster_42_T10
+[04:57:51] gpu1/w2 done 5004_conf_cadacr_43 rc=0
+[04:57:51] gpu1/w2 start 6009_ev_pfirst_42_T05
+[04:59:42] gpu0/w1 done 5002_conf_cadacr_42 rc=0
+[04:59:43] gpu0/w1 start 6010_ev_pfirst_42_T06
+[05:01:19] gpu0/w1 done 6010_ev_pfirst_42_T06 rc=0
+[05:01:20] gpu0/w1 start 6011_ev_pfirst_42_T08
+[05:01:48] gpu2/w1 done 5005_conf_cfixcr_44 rc=0
+[05:01:49] gpu2/w1 start 6012_val_pfirst_42_T05
+[05:02:30] gpu1/w1 done 5006_conf_cadacr_44 rc=0
+[05:02:30] gpu1/w1 start 6013_val_pfirst_42_T06
+[05:02:56] gpu0/w1 done 6011_ev_pfirst_42_T08 rc=0
+[05:02:57] gpu0/w1 start 6014_val_pfirst_42_T07
+[05:03:26] gpu2/w2 done 6008_val_raster_42_T10 rc=0
+[05:03:26] gpu2/w2 start 6015_val_pfirst_42_T08
+[05:04:10] gpu1/w2 done 6009_ev_pfirst_42_T05 rc=0
+[05:04:11] gpu1/w2 start 6016_val_pfirst_42_T10
+[05:04:46] gpu0/w1 done 6014_val_pfirst_42_T07 rc=0
+[05:04:47] gpu0/w1 start 6017_ev_pshuf_42_T05
+[05:05:23] gpu2/w1 done 6012_val_pfirst_42_T05 rc=0
+[05:05:24] gpu2/w1 start 6018_ev_pshuf_42_T06
+[05:06:07] gpu1/w1 done 6013_val_pfirst_42_T06 rc=0
+[05:06:09] gpu1/w1 start 6019_ev_pshuf_42_T08
+[05:06:48] gpu0/w1 done 6017_ev_pshuf_42_T05 rc=0
+[05:06:49] gpu0/w1 start 6020_val_pshuf_42_T05
+[05:07:20] gpu2/w2 done 6015_val_pfirst_42_T08 rc=0
+[05:07:22] gpu2/w2 start 6021_val_pshuf_42_T06
+[05:08:04] gpu1/w2 done 6016_val_pfirst_42_T10 rc=0
+[05:08:06] gpu1/w2 start 6022_val_pshuf_42_T07
+[05:08:47] gpu0/w1 done 6020_val_pshuf_42_T05 rc=0
+[05:08:48] gpu0/w1 start 6023_val_pshuf_42_T08
+[05:09:17] gpu2/w1 done 6018_ev_pshuf_42_T06 rc=0
+[05:09:19] gpu2/w1 start 6024_val_pshuf_42_T10
+[05:10:02] gpu1/w1 done 6019_ev_pshuf_42_T08 rc=0
+[05:10:04] gpu1/w1 start 6025_ev_pshufc_42_T05
+[05:10:42] gpu0/w1 done 6023_val_pshuf_42_T08 rc=0
+[05:10:44] gpu0/w1 start 6026_ev_pshufc_42_T06
+[05:11:13] gpu2/w2 done 6021_val_pshuf_42_T06 rc=0
+[05:11:14] gpu2/w2 start 6027_ev_pshufc_42_T08
+[05:12:00] gpu1/w2 done 6022_val_pshuf_42_T07 rc=0
+[05:12:02] gpu1/w2 start 6028_val_pshufc_42_T05
+[05:12:44] gpu0/w1 done 6026_ev_pshufc_42_T06 rc=0
+[05:12:45] gpu0/w1 start 6029_val_pshufc_42_T06
+[05:13:08] gpu2/w1 done 6024_val_pshuf_42_T10 rc=0
+[05:13:10] gpu2/w1 start 6030_val_pshufc_42_T07
+[05:13:57] gpu1/w1 done 6025_ev_pshufc_42_T05 rc=0
+[05:13:59] gpu1/w1 start 6031_val_pshufc_42_T08
+[05:14:40] gpu0/w1 done 6029_val_pshufc_42_T06 rc=0
+[05:14:42] gpu0/w1 start 6032_val_pshufc_42_T10
+[05:15:04] gpu2/w2 done 6027_ev_pshufc_42_T08 rc=0
+[05:15:06] gpu2/w2 start 6033_ev_raster_43_T05
+[05:15:55] gpu1/w2 done 6028_val_pshufc_42_T05 rc=0
+[05:15:56] gpu1/w2 start 6034_ev_raster_43_T06
+[05:16:40] gpu0/w1 done 6032_val_pshufc_42_T10 rc=0
+[05:16:42] gpu0/w1 start 6035_ev_raster_43_T08
+[05:17:05] gpu2/w1 done 6030_val_pshufc_42_T07 rc=0
+[05:17:07] gpu2/w1 start 6036_val_raster_43_T05
+[05:17:51] gpu1/w1 done 6031_val_pshufc_42_T08 rc=0
+[05:17:52] gpu1/w1 start 6037_val_raster_43_T06
+[05:18:37] gpu0/w1 done 6035_ev_raster_43_T08 rc=0
+[05:18:38] gpu0/w1 start 6038_val_raster_43_T07
+[05:19:01] gpu2/w2 done 6033_ev_raster_43_T05 rc=0
+[05:19:03] gpu2/w2 start 6039_val_raster_43_T08
+[05:19:20] gpu0/w2 done 5100_boot rc=0
+[05:19:20] gpu0/w2 start 6040_val_raster_43_T10
+[05:19:44] gpu1/w2 done 6034_ev_raster_43_T06 rc=0
+[05:19:45] gpu1/w2 start 6041_ev_pfirst_43_T05
+[05:20:25] gpu0/w1 done 6038_val_raster_43_T07 rc=0
+[05:20:25] gpu0/w1 start 6042_ev_pfirst_43_T06
+[05:20:43] gpu2/w1 done 6036_val_raster_43_T05 rc=0
+[05:20:43] gpu2/w1 start 6043_ev_pfirst_43_T08
+[05:21:21] gpu1/w1 done 6037_val_raster_43_T06 rc=0
+[05:21:22] gpu1/w1 start 6044_val_pfirst_43_T05
+[05:22:02] gpu0/w2 done 6040_val_raster_43_T10 rc=0
+[05:22:02] gpu0/w2 start 6045_val_pfirst_43_T06
+[05:22:20] gpu2/w2 done 6039_val_raster_43_T08 rc=0
+[05:22:20] gpu2/w2 start 6046_val_pfirst_43_T07
+[05:22:57] gpu1/w2 done 6041_ev_pfirst_43_T05 rc=0
+[05:22:58] gpu1/w2 start 6047_val_pfirst_43_T08
+[05:23:39] gpu0/w1 done 6042_ev_pfirst_43_T06 rc=0
+[05:23:39] gpu0/w1 start 6048_val_pfirst_43_T10
+[05:23:56] gpu2/w1 done 6043_ev_pfirst_43_T08 rc=0
+[05:23:57] gpu2/w1 start 6049_ev_pshuf_43_T05
+[05:24:34] gpu1/w1 done 6044_val_pfirst_43_T05 rc=0
+[05:24:35] gpu1/w1 start 6050_ev_pshuf_43_T06
+[05:25:16] gpu0/w2 done 6045_val_pfirst_43_T06 rc=0
+[05:25:17] gpu0/w2 start 6051_ev_pshuf_43_T08
+[05:25:33] gpu2/w2 done 6046_val_pfirst_43_T07 rc=0
+[05:25:34] gpu2/w2 start 6052_val_pshuf_43_T05
+[05:26:11] gpu1/w2 done 6047_val_pfirst_43_T08 rc=0
+[05:26:11] gpu1/w2 start 6053_val_pshuf_43_T06
+[05:26:54] gpu0/w1 done 6048_val_pfirst_43_T10 rc=0
+[05:26:54] gpu0/w1 start 6054_val_pshuf_43_T07
+[05:27:10] gpu2/w1 done 6049_ev_pshuf_43_T05 rc=0
+[05:27:11] gpu2/w1 start 6055_val_pshuf_43_T08
+[05:27:47] gpu1/w1 done 6050_ev_pshuf_43_T06 rc=0
+[05:27:48] gpu1/w1 start 6056_val_pshuf_43_T10
+[05:28:31] gpu0/w2 done 6051_ev_pshuf_43_T08 rc=0
+[05:28:32] gpu0/w2 start 6057_ev_pshufc_43_T05
+[05:28:47] gpu2/w2 done 6052_val_pshuf_43_T05 rc=0
+[05:28:48] gpu2/w2 start 6058_ev_pshufc_43_T06
+[05:29:23] gpu1/w2 done 6053_val_pshuf_43_T06 rc=0
+[05:29:24] gpu1/w2 start 6059_ev_pshufc_43_T08
+[05:30:09] gpu0/w1 done 6054_val_pshuf_43_T07 rc=0
+[05:30:09] gpu0/w1 start 6060_val_pshufc_43_T05
+[05:30:24] gpu2/w1 done 6055_val_pshuf_43_T08 rc=0
+[05:30:24] gpu2/w1 start 6061_val_pshufc_43_T06
+[05:31:00] gpu1/w1 done 6056_val_pshuf_43_T10 rc=0
+[05:31:00] gpu1/w1 start 6062_val_pshufc_43_T07
+[05:31:46] gpu0/w2 done 6057_ev_pshufc_43_T05 rc=0
+[05:31:47] gpu0/w2 start 6063_val_pshufc_43_T08
+[05:32:01] gpu2/w2 done 6058_ev_pshufc_43_T06 rc=0
+[05:32:01] gpu2/w2 start 6064_val_pshufc_43_T10
+[05:32:37] gpu1/w2 done 6059_ev_pshufc_43_T08 rc=0
+[05:32:37] gpu1/w2 start 6065_ev_raster_44_T05
+[05:33:24] gpu0/w1 done 6060_val_pshufc_43_T05 rc=0
+[05:33:24] gpu0/w1 start 6066_ev_raster_44_T06
+[05:33:38] gpu2/w1 done 6061_val_pshufc_43_T06 rc=0
+[05:33:38] gpu2/w1 start 6067_ev_raster_44_T08
+[05:34:14] gpu1/w1 done 6062_val_pshufc_43_T07 rc=0
+[05:34:14] gpu1/w1 start 6068_val_raster_44_T05
+[05:35:01] gpu0/w2 done 6063_val_pshufc_43_T08 rc=0
+[05:35:01] gpu0/w2 start 6069_val_raster_44_T06
+[05:35:15] gpu2/w2 done 6064_val_pshufc_43_T10 rc=0
+[05:35:15] gpu2/w2 start 6070_val_raster_44_T07
+[05:35:50] gpu1/w2 done 6065_ev_raster_44_T05 rc=0
+[05:35:50] gpu1/w2 start 6071_val_raster_44_T08
+[05:36:38] gpu0/w1 done 6066_ev_raster_44_T06 rc=0
+[05:36:39] gpu0/w1 start 6072_val_raster_44_T10
+[05:36:51] gpu2/w1 done 6067_ev_raster_44_T08 rc=0
+[05:36:52] gpu2/w1 start 6073_ev_pfirst_44_T05
+[05:37:26] gpu1/w1 done 6068_val_raster_44_T05 rc=0
+[05:37:27] gpu1/w1 start 6074_ev_pfirst_44_T06
+[05:38:15] gpu0/w2 done 6069_val_raster_44_T06 rc=0
+[05:38:16] gpu0/w2 start 6075_ev_pfirst_44_T08
+[05:38:28] gpu2/w2 done 6070_val_raster_44_T07 rc=0
+[05:38:29] gpu2/w2 start 6076_val_pfirst_44_T05
+[05:39:03] gpu1/w2 done 6071_val_raster_44_T08 rc=0
+[05:39:03] gpu1/w2 start 6077_val_pfirst_44_T06
+[05:39:53] gpu0/w1 done 6072_val_raster_44_T10 rc=0
+[05:39:53] gpu0/w1 start 6078_val_pfirst_44_T07
+[05:40:05] gpu2/w1 done 6073_ev_pfirst_44_T05 rc=0
+[05:40:05] gpu2/w1 start 6079_val_pfirst_44_T08
+[05:40:39] gpu1/w1 done 6074_ev_pfirst_44_T06 rc=0
+[05:40:40] gpu1/w1 start 6080_val_pfirst_44_T10
+[05:41:29] gpu0/w2 done 6075_ev_pfirst_44_T08 rc=0
+[05:41:30] gpu0/w2 start 6081_ev_pshuf_44_T05
+[05:41:41] gpu2/w2 done 6076_val_pfirst_44_T05 rc=0
+[05:41:42] gpu2/w2 start 6082_ev_pshuf_44_T06
+[05:42:15] gpu1/w2 done 6077_val_pfirst_44_T06 rc=0
+[05:42:16] gpu1/w2 start 6083_ev_pshuf_44_T08
+[05:43:06] gpu0/w1 done 6078_val_pfirst_44_T07 rc=0
+[05:43:06] gpu0/w1 start 6084_val_pshuf_44_T05
+[05:43:18] gpu2/w1 done 6079_val_pfirst_44_T08 rc=0
+[05:43:18] gpu2/w1 start 6085_val_pshuf_44_T06
+[05:43:51] gpu1/w1 done 6080_val_pfirst_44_T10 rc=0
+[05:43:52] gpu1/w1 start 6086_val_pshuf_44_T07
+[05:44:43] gpu0/w2 done 6081_ev_pshuf_44_T05 rc=0
+[05:44:43] gpu0/w2 start 6087_val_pshuf_44_T08
+[05:44:54] gpu2/w2 done 6082_ev_pshuf_44_T06 rc=0
+[05:44:55] gpu2/w2 start 6088_val_pshuf_44_T10
+[05:45:28] gpu1/w2 done 6083_ev_pshuf_44_T08 rc=0
+[05:45:28] gpu1/w2 start 6089_ev_pshufc_44_T05
+[05:46:19] gpu0/w1 done 6084_val_pshuf_44_T05 rc=0
+[05:46:20] gpu0/w1 start 6090_ev_pshufc_44_T06
+[05:46:31] gpu2/w1 done 6085_val_pshuf_44_T06 rc=0
+[05:46:31] gpu2/w1 start 6091_ev_pshufc_44_T08
+[05:47:04] gpu1/w1 done 6086_val_pshuf_44_T07 rc=0
+[05:47:05] gpu1/w1 start 6092_val_pshufc_44_T05
+[05:47:56] gpu0/w2 done 6087_val_pshuf_44_T08 rc=0
+[05:47:57] gpu0/w2 start 6093_val_pshufc_44_T06
+[05:48:07] gpu2/w2 done 6088_val_pshuf_44_T10 rc=0
+[05:48:08] gpu2/w2 start 6094_val_pshufc_44_T07
+[05:48:40] gpu1/w2 done 6089_ev_pshufc_44_T05 rc=0
+[05:48:41] gpu1/w2 start 6095_val_pshufc_44_T08
+[05:49:34] gpu0/w1 done 6090_ev_pshufc_44_T06 rc=0
+[05:49:34] gpu0/w1 start 6096_val_pshufc_44_T10
+[05:49:45] gpu2/w1 done 6091_ev_pshufc_44_T08 rc=0
+[05:50:17] gpu1/w1 done 6092_val_pshufc_44_T05 rc=0
+[05:51:13] gpu0/w2 done 6093_val_pshufc_44_T06 rc=0
+[05:51:23] gpu2/w2 done 6094_val_pshufc_44_T07 rc=0
+[05:51:55] gpu1/w2 done 6095_val_pshufc_44_T08 rc=0
+[05:52:50] gpu0/w1 done 6096_val_pshufc_44_T10 rc=0

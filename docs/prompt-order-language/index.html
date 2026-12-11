@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Does the Prompt Decide the Order, and the Language?</title>
+<meta name="description" content="Letting the prompt decide the generation order costs image quality whether or not the order is relevant to the prompt; letting it decide the language costs alignment, and only that loss could be repaired. We measure both with matched controls in a small, fully controlled setting.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Does the Prompt Decide the Order, and the Language?">
+<meta property="og:description" content="Letting the prompt decide the generation order costs image quality whether or not the order is relevant to the prompt; letting it decide the language costs alignment, and only that loss could be repaired. We measure both with matched controls in a small, fully controlled setting.">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<main>
+
+<header class="hero">
+  <p class="venue">ViLaMA 2026 &middot; Vision Language Models and Applications workshop at ICVGIP 2026, Kolkata</p>
+  <h1>Does the Prompt Decide the Order, and the Language?</h1>
+  <p class="subtitle">A Controlled Study of Conditioning Choices in Autoregressive Image Generation</p>
+  <p class="authors"><span>Barshneyo Chakraborty<sup>1,&lowast;</sup></span> <span>Seshadri Mazumder<sup>2,&lowast;</sup></span></p>
+  <p class="affils"><span><sup>1</sup>Ramakrishna Mission Vivekananda Educational and Research Institute, Howrah</span>
+    <span><sup>2</sup>International Institute of Information Technology, Hyderabad</span></p>
+  <p class="note"><sup>&lowast;</sup>Also with WEJOY Innovation Ventures Private Limited, Kharagpur, India</p>
+  <nav class="links" aria-label="Paper, supplementary material, code and citation">
+    <a class="btn" href="static/pdf/paper.pdf"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Paper</a>
+    <a class="btn" href="static/pdf/supplementary.pdf"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Supplementary</a>
+    <a class="btn" href="https://github.com/wejoy-research/image-generation/tree/main/prompt-order-language"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>Code</a>
+    <a class="btn" href="#bibtex"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h5v5c0 3-1.5 5-4 6"/><path d="M14 6h5v5c0 3-1.5 5-4 6"/></svg>BibTeX</a>
+  </nav>
+</header>
+
+<figure class="wide">
+  <a href="static/img/fig_teaser.png" title="Open the full-size figure"><img src="static/img/fig_teaser.png" width="1820" height="832" alt="Three panels: order maps for two prompts under raster, prompt-first and prompt-shuffled orders; bars of attribute recall by prompt language for three models with a no-text reference line; and bars of the cost of each flexibility in FID and in recall points."></a>
+  <figcaption><strong>Two flexibilities of an autoregressive image generator, and what each costs.</strong>
+    (a)&nbsp;The order in which the 8&times;8 image patches are generated: raster is the same for every prompt,
+    prompt-first starts with the patches the prompt is predicted to be about, prompt-shuffled uses another prompt&rsquo;s order.
+    (b)&nbsp;Attribute recall by prompt language for the English-only model (M1), the same model given the prompt
+    translated back to English (M3) and a model trained on all three languages (M2).
+    (c)&nbsp;The cost of each flexibility relative to the default: raster order and an English prompt.</figcaption>
+</figure>
+<p class="hint">Tap a figure to open it at full size.</p>
+
+<p class="tldr"><strong>In short.</strong> Letting the prompt decide the generation order costs image quality whether or not the order is relevant to the prompt; letting it decide the language costs alignment, and only that loss could be repaired. We measure both with matched controls in a small, fully controlled setting.</p>
+
+<section id="abstract">
+  <h2>Abstract</h2>
+  <p>Token-based autoregressive text-to-image models inherit two defaults: tokens are generated in a fixed raster order, and prompts are written in English. We ask where such a model can afford to be flexible, in a controlled small-scale setting (captioned 64×64 CelebA-HQ, a 1M-parameter transformer over a frozen tokenizer, three seeds). On the output side, a generation order derived from the prompt through a text-predicted relevance map is worse than raster order in likelihood and Fréchet inception distance (FID): test negative log-likelihood (NLL) 5.138 vs. 4.725 nats/token, FID 151.7 vs. 121.6. Prompt-shuffled controls, whose orders are unrelated to their prompts, cost about as much (NLL 5.159, FID 151.7), and 16 random orders already cost as much as the prompt-conditioned ones: the cost appears whenever the order varies between prompts. A double position encoding, four times the training and a lower sampling temperature reduce it but do not remove it. Matching the order to the prompt recovers only part of the attribute recall lost by varying it. On the input side, prompting an English-trained model in Hindi and Bengali lowers attribute recall from 0.699 to 0.628 and 0.436 (0.400 without text) and raises FID above that of a model without text, although round-trip translation keeps most attribute keywords. Translating the prompt back or training on the languages restores recall to 0.692 (Hindi) and 0.675 (Bengali); training on the languages loses up to 3.9 points when the test prompts come from a second translator. Tuned on validation prompts, an entropy-adaptive sampling temperature gains no FID over a fixed one. The two flexibilities have different cost profiles: a varying order costs likelihood and FID but little alignment, a zero-shot language mostly alignment. The language loss was largely repaired, whereas the variants we tried only reduced the order cost; we state this asymmetry as a hypothesis, for one dataset, a small scale and machine-translated prompts.</p>
+</section>
+
+<section id="setup">
+  <h2>The study at a glance</h2>
+  <dl class="glance">
+    <dt>Question</dt><dd>Where can a token-based autoregressive text-to-image model afford to be flexible: in the order
+      in which it generates the image, or in the language of the prompt?</dd>
+    <dt>Setting</dt><dd>Captioned CelebA-HQ at 64&times;64 (28,000 training, 1,000 validation and 1,000 test images); a frozen
+      VQ-VAE tokenizer (8&times;8 codes from 512 entries) and a 1.0M-parameter transformer, the same for every variant;
+      three seeds per condition.</dd>
+    <dt>Varied</dt><dd>The generation order (raster, random, centre-out, prompt-first, prompt-last), the prompt language
+      (English, Hindi, Bengali; NLLB-200 translations and a multilingual CLIP text encoder) and the sampling temperature
+      (fixed and entropy-adaptive).</dd>
+    <dt>Controls</dt><dd>Prompt-shuffled orders (another prompt&rsquo;s order, per image and per caption), <i>K</i> random orders,
+      translating the prompt back to English, a model trained without text and a wrong-caption reference.</dd>
+    <dt>Measured</dt><dd>Test negative log-likelihood (NLL), FID, CLIP score and attribute recall (a linear probe for
+      seven attributes).</dd>
+  </dl>
+</section>
+
+<section id="order">
+  <h2>Output side: should the prompt decide the order?</h2>
+  <div class="two">
+    <div>
+      <h3>A varying order costs likelihood and quality, relevant or not</h3>
+      <p>Raster order reaches a test NLL of 4.725 nats/token and FID 121.6. Prompt-first, which
+        generates first the patches the prompt is about, reaches 5.138 and 151.7. Its
+        prompt-shuffled control, which uses another prompt&rsquo;s order, costs about as much (NLL 5.159,
+        FID 151.7), and so does a control that keeps one order per caption (NLL 5.152).
+        Sixteen random orders already cost as much as the 8,057 prompt-conditioned ones (NLL 5.138):
+        the cost appears whenever the order varies between prompts.</p>
+    </div>
+    <figure class="col">
+      <a href="static/img/fig_order_analysis.png" title="Open the full-size figure"><img src="static/img/fig_order_analysis.png" width="1192" height="736" alt="Strip chart of test NLL for the order policies, grouped by the number of distinct orders seen in training." loading="lazy"></a>
+      <figcaption>Test NLL against the number of distinct orders seen in training. Dots: seeds; bars: means; dotted
+        line: raster; hollow markers: the same orders with an own-cell position embedding.</figcaption>
+    </figure>
+  </div>
+  <h3>Matching the order to the prompt buys back only a little alignment</h3>
+  <p>On a grid of temperatures from 0.5 to 1 (three seeds), prompt-first is 1.3 to
+    1.9 recall points above its caption-level control, and higher in every seed at every
+    temperature. It exceeds raster only at low temperature: at <i>T</i>&nbsp;=&nbsp;0.5 it does so in every seed
+    (0.761 vs. 0.737) and still costs 12.8 FID. A double position encoding, four
+    times the training and a lower temperature each reduce the cost of a varying order; none removes it.</p>
+</section>
+
+<section id="language">
+  <h2>Input side: what does a language shift cost?</h2>
+  <div class="two">
+    <div>
+      <h3>Zero-shot Bengali is close to no text at all</h3>
+      <p>Prompted in Hindi and Bengali, the English-trained model&rsquo;s attribute recall falls from 0.699
+        to 0.628 and 0.436; a model trained without text reaches 0.400. Both gaps
+        remain on the 203 test prompts whose caption never occurs in training (20.4 points in
+        Bengali, 3.8 in Hindi).</p>
+    </div>
+    <figure class="col">
+      <a href="static/img/fig_samples_main.png" title="Open the full-size figure"><img src="static/img/fig_samples_main.png" width="1203" height="522" alt="Three rows of six generated face images: the English-only model prompted in English, the same model prompted in Bengali, and the three-language model prompted in Bengali." loading="lazy"></a>
+      <figcaption>Samples for the first six test prompts, not selected, with the same sampling noise in every row:
+        the English-only model M1 prompted in English and in Bengali, and the three-language model M2 prompted in
+        Bengali.</figcaption>
+    </figure>
+  </div>
+  <h3>It is mostly failed transfer, not translation damage</h3>
+  <p>Round-trip translation keeps the attribute keyword in at least 92% of the captions for six of the seven
+    attributes, yet the recall drop is large for attributes that survive translation almost perfectly. Translating the prompt
+    back to English or training on the languages restores recall to 0.692 (Hindi) and
+    0.675 (Bengali); training on the languages loses up to 3.9 points when the test
+    prompts come from a second translator.</p>
+  <figure class="wide">
+    <a href="static/img/fig_translation.png" title="Open the full-size figure"><img src="static/img/fig_translation.png" width="1810" height="468" alt="Two scatter plots of recall drop against round-trip retention per attribute for Hindi and Bengali." loading="lazy"></a>
+    <figcaption>Recall drop relative to the English prompt against round-trip keyword retention, per attribute
+      (Hindi: circles, Bengali: squares). (a)&nbsp;Zero-shot prompts (M1). (b)&nbsp;The same prompts translated back
+      to English (M3; note the different vertical scale).</figcaption>
+  </figure>
+</section>
+
+<section id="decoding">
+  <h2>Decoding: can the sampling temperature compensate?</h2>
+  <div class="two">
+    <div>
+      <h3>An adaptive temperature gains no FID over a tuned fixed one</h3>
+      <p>Selecting on the validation prompts among 7 fixed temperatures and 14
+        entropy-adaptive schedules gives <i>T</i>&nbsp;=&nbsp;0.7 and the schedule
+        (<i>T</i><sub>0</sub>, <i>&alpha;</i>, <i>&theta;</i>)&nbsp;=&nbsp;(1, 6, 0.2). On the test prompts the
+        schedule changes FID by +0.2 relative to the fixed temperature (95% paired bootstrap interval −0.1 to
+        +0.4). For Bengali, recall stays between 0.427 and 0.434 at every fixed
+        temperature: decoding does not repair conditioning the model does not understand.</p>
+    </div>
+    <figure class="col">
+      <a href="static/img/fig_temp_val.png" title="Open the full-size figure"><img src="static/img/fig_temp_val.png" width="1187" height="683" alt="FID against the mean temperature realised by fixed and entropy-adaptive decoding schedules." loading="lazy"></a>
+      <figcaption>Decoding sweep for M1 on the validation prompts (three seeds): FID averaged over the three prompt
+        languages against the mean temperature a schedule realises. Line: fixed temperatures; markers:
+        entropy-adaptive schedules.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="lessons">
+  <h2>Four lessons for evaluating conditioning choices</h2>
+  <ol class="lessons">
+    <li><strong>Compare any input-dependent order with a prompt-shuffled one.</strong> Order variability alone can
+      account for most of the effect.</li>
+    <li><strong>Add translate-back, no-text and wrong-caption references when evaluating multilingual prompts.</strong>
+      They separate translation damage from failed transfer and show whether the prompt is used at all.</li>
+    <li><strong>Tune a fixed temperature on held-out prompts before claiming gains for an adaptive one.</strong></li>
+    <li><strong>For multilingual generators of this kind, train on translated captions or translate the prompt</strong>
+      rather than relying on the text encoder to transfer.</li>
+  </ol>
+  <p class="scope"><strong>Scope.</strong> One aligned-face dataset at 64&times;64, a 1M-parameter transformer (with a
+    5.2M-parameter check), a blurry tokenizer, machine-translated prompts and a probe-based attribute recall. We state
+    the asymmetry between the two flexibilities as a hypothesis for this regime, not as a general law.</p>
+</section>
+
+<section id="code">
+  <h2>Code and data</h2>
+  <p>The release contains the experiment code, the data split, the captions and their translations and the raw result
+    of every run, with the scripts that turn those results into the paper&rsquo;s tables, number macros and data figures on
+    a CPU (<code>./figsrc/reproduce.sh</code> for the submitted runs, about a minute; <code>figsrc/cr_results.py</code>
+    for the camera-ready re-runs). Real face images, trained checkpoints and the dataset itself are not included
+    (licence and size): the captioned CelebA-HQ dataset is public on Hugging Face
+    (<code>Ryan-sjtu/celebahq-caption</code>) and the GPU scripts of the release regenerate the checkpoints.</p>
+  <p>Repository: <a href="https://github.com/wejoy-research/image-generation/tree/main/prompt-order-language">https://github.com/wejoy-research/image-generation/tree/main/prompt-order-language</a></p>
+</section>
+
+<section id="bibtex">
+  <h2>BibTeX</h2>
+  <div class="bib">
+    <button class="copy" type="button" data-target="bibtex-text">Copy</button>
+    <pre><code id="bibtex-text">@inproceedings{chakraborty2026prompt,
+  title     = {Does the Prompt Decide the Order, and the Language? {A} Controlled Study of
+               Conditioning Choices in Autoregressive Image Generation},
+  author    = {Chakraborty, Barshneyo and Mazumder, Seshadri},
+  booktitle = {ViLaMA Workshop (Vision Language Models and Applications) at the
+               Indian Conference on Computer Vision, Graphics and Image Processing (ICVGIP)},
+  address   = {Kolkata, India},
+  year      = {2026}
+}</code></pre>
+  </div>
+</section>
+
+<section id="acknowledgements">
+  <h2>Acknowledgements</h2>
+  <p>We thank WEJOY Innovation Ventures Private Limited, where this work was carried out during an internship.</p>
+</section>
+
+<footer>Last updated 11 December 2026.</footer>
+</main>
+<script>
+document.querySelectorAll("button.copy").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var el = document.getElementById(b.dataset.target);
+    var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); };
+    var fallback = function () {
+      var r = document.createRange(); r.selectNodeContents(el);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = "Press Ctrl+C";
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(el.innerText).then(done, fallback);
+    else fallback();
+  });
+});
+</script>
+</body>
+</html>

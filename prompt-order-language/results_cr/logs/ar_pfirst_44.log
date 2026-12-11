@@ -1,0 +1,54 @@
+$ROOT/venv/lib/python3.10/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+params 1.007232 M
+pfirst_s44 ep0 train 6.2030 val_nll 6.0931 acc 0.0052 14s
+pfirst_s44 ep1 train 5.9162 val_nll 5.7520 acc 0.0147 13s
+pfirst_s44 ep2 train 5.6885 val_nll 5.6354 acc 0.0176 13s
+pfirst_s44 ep3 train 5.6011 val_nll 5.5724 acc 0.0202 13s
+pfirst_s44 ep4 train 5.5474 val_nll 5.5327 acc 0.0213 13s
+pfirst_s44 ep5 train 5.5097 val_nll 5.4984 acc 0.0225 13s
+pfirst_s44 ep6 train 5.4808 val_nll 5.4767 acc 0.0230 13s
+pfirst_s44 ep7 train 5.4571 val_nll 5.4574 acc 0.0235 13s
+pfirst_s44 ep8 train 5.4371 val_nll 5.4384 acc 0.0249 13s
+pfirst_s44 ep9 train 5.4197 val_nll 5.4260 acc 0.0257 13s
+pfirst_s44 ep10 train 5.4021 val_nll 5.4111 acc 0.0263 13s
+pfirst_s44 ep11 train 5.3860 val_nll 5.3951 acc 0.0262 13s
+pfirst_s44 ep12 train 5.3686 val_nll 5.3781 acc 0.0274 13s
+pfirst_s44 ep13 train 5.3498 val_nll 5.3590 acc 0.0285 13s
+pfirst_s44 ep14 train 5.3322 val_nll 5.3439 acc 0.0292 13s
+pfirst_s44 ep15 train 5.3144 val_nll 5.3271 acc 0.0299 13s
+pfirst_s44 ep16 train 5.2963 val_nll 5.3060 acc 0.0310 13s
+pfirst_s44 ep17 train 5.2791 val_nll 5.2864 acc 0.0311 13s
+pfirst_s44 ep18 train 5.2619 val_nll 5.2670 acc 0.0321 13s
+pfirst_s44 ep19 train 5.2437 val_nll 5.2470 acc 0.0330 13s
+pfirst_s44 ep20 train 5.2269 val_nll 5.2288 acc 0.0335 13s
+pfirst_s44 ep21 train 5.2116 val_nll 5.2123 acc 0.0345 13s
+pfirst_s44 ep22 train 5.1973 val_nll 5.1993 acc 0.0340 13s
+pfirst_s44 ep23 train 5.1854 val_nll 5.1890 acc 0.0350 13s
+pfirst_s44 ep24 train 5.1749 val_nll 5.1772 acc 0.0356 13s
+pfirst_s44 ep25 train 5.1658 val_nll 5.1705 acc 0.0360 13s
+pfirst_s44 ep26 train 5.1572 val_nll 5.1621 acc 0.0364 13s
+pfirst_s44 ep27 train 5.1490 val_nll 5.1536 acc 0.0362 13s
+pfirst_s44 ep28 train 5.1428 val_nll 5.1487 acc 0.0367 13s
+pfirst_s44 ep29 train 5.1363 val_nll 5.1436 acc 0.0370 13s
+pfirst_s44 ep30 train 5.1307 val_nll 5.1386 acc 0.0372 13s
+pfirst_s44 ep31 train 5.1258 val_nll 5.1358 acc 0.0375 13s
+pfirst_s44 ep32 train 5.1215 val_nll 5.1306 acc 0.0373 13s
+pfirst_s44 ep33 train 5.1167 val_nll 5.1280 acc 0.0379 13s
+pfirst_s44 ep34 train 5.1135 val_nll 5.1235 acc 0.0375 13s
+pfirst_s44 ep35 train 5.1100 val_nll 5.1212 acc 0.0383 13s
+pfirst_s44 ep36 train 5.1077 val_nll 5.1200 acc 0.0380 13s
+pfirst_s44 ep37 train 5.1048 val_nll 5.1177 acc 0.0384 13s
+pfirst_s44 ep38 train 5.1028 val_nll 5.1173 acc 0.0388 13s
+pfirst_s44 ep39 train 5.1002 val_nll 5.1147 acc 0.0385 13s
+pfirst_s44 ep40 train 5.0993 val_nll 5.1141 acc 0.0384 13s
+pfirst_s44 ep41 train 5.0972 val_nll 5.1129 acc 0.0384 13s
+pfirst_s44 ep42 train 5.0971 val_nll 5.1127 acc 0.0384 13s
+pfirst_s44 ep43 train 5.0959 val_nll 5.1119 acc 0.0385 13s
+pfirst_s44 ep44 train 5.0951 val_nll 5.1114 acc 0.0388 13s
+pfirst_s44 ep45 train 5.0944 val_nll 5.1112 acc 0.0387 13s
+pfirst_s44 ep46 train 5.0942 val_nll 5.1110 acc 0.0388 13s
+pfirst_s44 ep47 train 5.0937 val_nll 5.1110 acc 0.0388 13s
+pfirst_s44 ep48 train 5.0938 val_nll 5.1110 acc 0.0388 13s
+pfirst_s44 ep49 train 5.0940 val_nll 5.1110 acc 0.0388 13s
+AR_DONE

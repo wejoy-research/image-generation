@@ -1,0 +1,30 @@
+distinct test captions 629
+$ROOT/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py:805: UserWarning: Not enough free disk space to download the file. The expected file size is: 5482.88 MB. The target location $HOME/.cache/huggingface/hub/models--facebook--nllb-200-distilled-1.3B/blobs only has 2239.76 MB free disk space.
+  warnings.warn(
+Traceback (most recent call last):
+  File "$ROOT/src/translate_alt.py", line 7, in <module>
+    name = "facebook/nllb-200-distilled-1.3B"; m = AutoModelForSeq2SeqLM.from_pretrained(name, torch_dtype=torch.float16).to(dev).eval()
+  File "$ROOT/venv/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py", line 564, in from_pretrained
+    return model_class.from_pretrained(
+  File "$ROOT/venv/lib/python3.10/site-packages/transformers/modeling_utils.py", line 3838, in from_pretrained
+    resolved_archive_file = cached_file(
+  File "$ROOT/venv/lib/python3.10/site-packages/transformers/utils/hub.py", line 403, in cached_file
+    resolved_file = hf_hub_download(
+  File "$ROOT/venv/lib/python3.10/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+  File "$ROOT/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1014, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+  File "$ROOT/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1175, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "$ROOT/venv/lib/python3.10/site-packages/huggingface_hub/file_download.py", line 1713, in _download_to_tmp_and_move
+    with incomplete_path.open("ab") as f:
+OSError: [Errno 122] Disk quota exceeded
+distinct test captions 629
+hi 337 s
+bn 387 s
+'a photography of a bald man in a suit and tie' | सूट और टाई में एक गंजे आदमी की एक तस्वीर | A picture of a bald man in a suit and tie | একটি স্যুট এবং টাই সঙ্গে একটি baldman একটি ফটোগ্রাফি | A photograph of a bald man in a suit and tie.
+'a photography of a bald man in a suit smiling for the camera' | कैमरे के लिए मुस्कुराते हुए सूट में एक गंजे आदमी की एक तस्वीर | A picture of a bald man in a suit smiling for the camera | ক্যামেরার জন্য হাসি একটি স্যুট মধ্যে একটি baldman একটি ফটোগ্রাফি | A photo of a bald man in a suit smiling for the camera
+'a photography of a bald man smiling at the camera' | कैमरे पर मुस्कुराते हुए एक गंजे आदमी की एक तस्वीर | A picture of a bald man smiling for the camera | ক্যামেরার দিকে হাসিমুখে একটি কেশব পুরুষের একটি ফটোগ্রাফি | A photograph of a hairy man smiling at the camera
+'a photography of a bald man wearing glasses and a suit' | चश्मा और सूट पहने हुए गंजे आदमी की तस्वीर | A picture of a bald man wearing glasses and a suit | চশমা এবং একটি স্যুট পরা একটি bald পুরুষের একটি ছবি | A picture of a bald man wearing glasses and a suit
+'a photography of a bald man with a beard and a leather jacket' | दाढ़ी और चमड़े की जैकेट के साथ एक गंजे आदमी की एक तस्वीर | A picture of a bald man with a beard and a leather jacket | দাড়ি এবং একটি চামড়া জ্যাকেট সঙ্গে একটি baldman একটি ছবি | A picture of a bald man with a beard and a leather jacket
+cos(en, alt hi) 0.8281208872795105 cos(en, alt bn) 0.5294228792190552 | main pipeline: 0.8304084539413452 0.5363166928291321 ALT_DONE

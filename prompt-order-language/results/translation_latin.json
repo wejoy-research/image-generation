@@ -1,0 +1,76 @@
+{
+ "hi": {
+  "share_with_latin_word": 0.008666666666666666,
+  "top_latin_words": [
+   [
+    "mustache",
+    187
+   ],
+   [
+    "eyeliner",
+    49
+   ],
+   [
+    "boy",
+    13
+   ],
+   [
+    "updo",
+    7
+   ],
+   [
+    "tia",
+    3
+   ],
+   [
+    "bandana",
+    2
+   ],
+   [
+    "eyeliners",
+    2
+   ],
+   [
+    "piercings",
+    2
+   ]
+  ]
+ },
+ "bn": {
+  "share_with_latin_word": 0.08853333333333334,
+  "top_latin_words": [
+   [
+    "necklace",
+    1862
+   ],
+   [
+    "mustache",
+    231
+   ],
+   [
+    "lipstick",
+    143
+   ],
+   [
+    "bun",
+    70
+   ],
+   [
+    "plaid",
+    53
+   ],
+   [
+    "eyeliner",
+    48
+   ],
+   [
+    "braid",
+    37
+   ],
+   [
+    "hoop",
+    32
+   ]
+  ]
+ }
+}

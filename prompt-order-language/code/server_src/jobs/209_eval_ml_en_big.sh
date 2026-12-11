@@ -1,0 +1,3 @@
+#EVAL
+until [ -f ckpt/ar_ml_en_big_s42.pt ]; do sleep 30; done
+env AR_D=256 AR_L=6 AR_H=8 AR_FF=1024 python src/ml_eval.py --name ml_en_big_s42 --tag t1 >> logs/mleval_big.log 2>&1

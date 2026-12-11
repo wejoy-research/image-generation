@@ -1,0 +1,4 @@
+en 30000 torch.Size([30000, 512])
+hi 30000 torch.Size([30000, 512])
+bn 30000 torch.Size([30000, 512])
+cross-lang cosine en-hi 0.8268182277679443 en-bn 0.5378175377845764 hi-bn 0.7045671939849854

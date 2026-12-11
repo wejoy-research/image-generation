@@ -1,0 +1,5 @@
+captions identical to the paper's: True 30000
+split identical to the paper's: True
+CLIP relevance maps vs the paper's: max abs diff 0.0 mean abs diff 0.0
+caption-level control: one order per caption: True | captions keeping their own order: 0 0 of 8470
+distinct orders in training: prompt-first 8057 caption-shuffled 8057 image-shuffled 8036 | captions with >1 order under the image-level control: 2379

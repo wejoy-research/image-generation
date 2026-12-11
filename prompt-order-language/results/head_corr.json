@@ -1,0 +1,12 @@
+{
+ "val": {
+  "head": 0.6549815535545349,
+  "constant_mean_map": 0.4514235258102417
+ },
+ "test": {
+  "head": 0.6582786440849304,
+  "constant_mean_map": 0.4451960623264313
+ },
+ "share_within_map_variance_mean_map": 0.4234631061553955,
+ "share_second_moment_mean_map_uncentred": 0.9287715554237366
+}

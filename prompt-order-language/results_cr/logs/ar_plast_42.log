@@ -1,0 +1,54 @@
+$ROOT/venv/lib/python3.10/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+params 1.007232 M
+plast_s42 ep0 train 6.2010 val_nll 6.0814 acc 0.0065 14s
+plast_s42 ep1 train 5.8728 val_nll 5.7435 acc 0.0140 13s
+plast_s42 ep2 train 5.6782 val_nll 5.6290 acc 0.0175 13s
+plast_s42 ep3 train 5.5872 val_nll 5.5583 acc 0.0191 13s
+plast_s42 ep4 train 5.5294 val_nll 5.5111 acc 0.0222 13s
+plast_s42 ep5 train 5.4854 val_nll 5.4668 acc 0.0233 13s
+plast_s42 ep6 train 5.4493 val_nll 5.4392 acc 0.0244 13s
+plast_s42 ep7 train 5.4191 val_nll 5.4107 acc 0.0243 13s
+plast_s42 ep8 train 5.3924 val_nll 5.3893 acc 0.0260 13s
+plast_s42 ep9 train 5.3687 val_nll 5.3668 acc 0.0264 13s
+plast_s42 ep10 train 5.3472 val_nll 5.3500 acc 0.0275 13s
+plast_s42 ep11 train 5.3287 val_nll 5.3336 acc 0.0283 13s
+plast_s42 ep12 train 5.3112 val_nll 5.3174 acc 0.0295 13s
+plast_s42 ep13 train 5.2958 val_nll 5.3039 acc 0.0311 13s
+plast_s42 ep14 train 5.2805 val_nll 5.2897 acc 0.0308 13s
+plast_s42 ep15 train 5.2651 val_nll 5.2759 acc 0.0323 13s
+plast_s42 ep16 train 5.2513 val_nll 5.2660 acc 0.0322 13s
+plast_s42 ep17 train 5.2372 val_nll 5.2506 acc 0.0322 13s
+plast_s42 ep18 train 5.2238 val_nll 5.2381 acc 0.0329 13s
+plast_s42 ep19 train 5.2123 val_nll 5.2290 acc 0.0332 13s
+plast_s42 ep20 train 5.2010 val_nll 5.2191 acc 0.0340 13s
+plast_s42 ep21 train 5.1907 val_nll 5.2125 acc 0.0340 13s
+plast_s42 ep22 train 5.1809 val_nll 5.1989 acc 0.0352 13s
+plast_s42 ep23 train 5.1714 val_nll 5.1917 acc 0.0353 13s
+plast_s42 ep24 train 5.1629 val_nll 5.1844 acc 0.0359 13s
+plast_s42 ep25 train 5.1542 val_nll 5.1788 acc 0.0362 13s
+plast_s42 ep26 train 5.1467 val_nll 5.1713 acc 0.0364 13s
+plast_s42 ep27 train 5.1407 val_nll 5.1651 acc 0.0363 13s
+plast_s42 ep28 train 5.1336 val_nll 5.1612 acc 0.0367 13s
+plast_s42 ep29 train 5.1281 val_nll 5.1550 acc 0.0373 13s
+plast_s42 ep30 train 5.1221 val_nll 5.1484 acc 0.0369 13s
+plast_s42 ep31 train 5.1174 val_nll 5.1470 acc 0.0379 13s
+plast_s42 ep32 train 5.1132 val_nll 5.1428 acc 0.0375 13s
+plast_s42 ep33 train 5.1089 val_nll 5.1394 acc 0.0383 13s
+plast_s42 ep34 train 5.1066 val_nll 5.1386 acc 0.0379 13s
+plast_s42 ep35 train 5.1023 val_nll 5.1346 acc 0.0379 13s
+plast_s42 ep36 train 5.0996 val_nll 5.1327 acc 0.0381 13s
+plast_s42 ep37 train 5.0977 val_nll 5.1317 acc 0.0382 13s
+plast_s42 ep38 train 5.0950 val_nll 5.1286 acc 0.0389 13s
+plast_s42 ep39 train 5.0933 val_nll 5.1277 acc 0.0386 13s
+plast_s42 ep40 train 5.0917 val_nll 5.1259 acc 0.0388 13s
+plast_s42 ep41 train 5.0906 val_nll 5.1260 acc 0.0389 13s
+plast_s42 ep42 train 5.0899 val_nll 5.1253 acc 0.0387 13s
+plast_s42 ep43 train 5.0891 val_nll 5.1250 acc 0.0388 13s
+plast_s42 ep44 train 5.0880 val_nll 5.1249 acc 0.0387 13s
+plast_s42 ep45 train 5.0871 val_nll 5.1241 acc 0.0388 13s
+plast_s42 ep46 train 5.0874 val_nll 5.1241 acc 0.0388 13s
+plast_s42 ep47 train 5.0869 val_nll 5.1240 acc 0.0387 13s
+plast_s42 ep48 train 5.0868 val_nll 5.1239 acc 0.0387 13s
+plast_s42 ep49 train 5.0867 val_nll 5.1239 acc 0.0387 13s
+AR_DONE

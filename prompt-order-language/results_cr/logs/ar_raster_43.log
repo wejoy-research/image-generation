@@ -1,0 +1,54 @@
+$ROOT/venv/lib/python3.10/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+params 1.007232 M
+raster_s43 ep0 train 6.1695 val_nll 5.9251 acc 0.0093 14s
+raster_s43 ep1 train 5.7288 val_nll 5.5586 acc 0.0188 13s
+raster_s43 ep2 train 5.4447 val_nll 5.3384 acc 0.0261 13s
+raster_s43 ep3 train 5.2932 val_nll 5.2272 acc 0.0309 13s
+raster_s43 ep4 train 5.2052 val_nll 5.1516 acc 0.0352 13s
+raster_s43 ep5 train 5.1431 val_nll 5.0951 acc 0.0377 13s
+raster_s43 ep6 train 5.0928 val_nll 5.0501 acc 0.0401 13s
+raster_s43 ep7 train 5.0510 val_nll 5.0093 acc 0.0420 13s
+raster_s43 ep8 train 5.0157 val_nll 4.9811 acc 0.0432 13s
+raster_s43 ep9 train 4.9857 val_nll 4.9509 acc 0.0451 13s
+raster_s43 ep10 train 4.9584 val_nll 4.9268 acc 0.0471 13s
+raster_s43 ep11 train 4.9349 val_nll 4.9084 acc 0.0475 13s
+raster_s43 ep12 train 4.9145 val_nll 4.8899 acc 0.0477 13s
+raster_s43 ep13 train 4.8953 val_nll 4.8714 acc 0.0492 13s
+raster_s43 ep14 train 4.8792 val_nll 4.8545 acc 0.0500 13s
+raster_s43 ep15 train 4.8632 val_nll 4.8439 acc 0.0505 13s
+raster_s43 ep16 train 4.8494 val_nll 4.8301 acc 0.0512 13s
+raster_s43 ep17 train 4.8369 val_nll 4.8205 acc 0.0524 13s
+raster_s43 ep18 train 4.8257 val_nll 4.8140 acc 0.0520 13s
+raster_s43 ep19 train 4.8147 val_nll 4.8036 acc 0.0531 13s
+raster_s43 ep20 train 4.8057 val_nll 4.7963 acc 0.0531 13s
+raster_s43 ep21 train 4.7965 val_nll 4.7886 acc 0.0537 13s
+raster_s43 ep22 train 4.7884 val_nll 4.7826 acc 0.0537 13s
+raster_s43 ep23 train 4.7808 val_nll 4.7765 acc 0.0543 13s
+raster_s43 ep24 train 4.7739 val_nll 4.7719 acc 0.0544 13s
+raster_s43 ep25 train 4.7675 val_nll 4.7672 acc 0.0549 13s
+raster_s43 ep26 train 4.7624 val_nll 4.7632 acc 0.0549 13s
+raster_s43 ep27 train 4.7563 val_nll 4.7602 acc 0.0551 13s
+raster_s43 ep28 train 4.7519 val_nll 4.7546 acc 0.0551 13s
+raster_s43 ep29 train 4.7472 val_nll 4.7515 acc 0.0551 13s
+raster_s43 ep30 train 4.7432 val_nll 4.7485 acc 0.0552 13s
+raster_s43 ep31 train 4.7388 val_nll 4.7480 acc 0.0559 13s
+raster_s43 ep32 train 4.7353 val_nll 4.7455 acc 0.0560 13s
+raster_s43 ep33 train 4.7329 val_nll 4.7419 acc 0.0554 13s
+raster_s43 ep34 train 4.7299 val_nll 4.7420 acc 0.0560 13s
+raster_s43 ep35 train 4.7278 val_nll 4.7397 acc 0.0560 13s
+raster_s43 ep36 train 4.7247 val_nll 4.7373 acc 0.0569 13s
+raster_s43 ep37 train 4.7228 val_nll 4.7373 acc 0.0561 13s
+raster_s43 ep38 train 4.7212 val_nll 4.7365 acc 0.0564 13s
+raster_s43 ep39 train 4.7200 val_nll 4.7346 acc 0.0567 13s
+raster_s43 ep40 train 4.7184 val_nll 4.7340 acc 0.0561 13s
+raster_s43 ep41 train 4.7168 val_nll 4.7342 acc 0.0561 13s
+raster_s43 ep42 train 4.7167 val_nll 4.7335 acc 0.0558 13s
+raster_s43 ep43 train 4.7159 val_nll 4.7326 acc 0.0560 13s
+raster_s43 ep44 train 4.7145 val_nll 4.7324 acc 0.0563 13s
+raster_s43 ep45 train 4.7148 val_nll 4.7322 acc 0.0562 13s
+raster_s43 ep46 train 4.7140 val_nll 4.7321 acc 0.0561 13s
+raster_s43 ep47 train 4.7133 val_nll 4.7321 acc 0.0561 13s
+raster_s43 ep48 train 4.7134 val_nll 4.7321 acc 0.0561 13s
+raster_s43 ep49 train 4.7132 val_nll 4.7321 acc 0.0561 13s
+AR_DONE

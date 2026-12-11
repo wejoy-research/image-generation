@@ -1,0 +1,5 @@
+{
+ "fid_recon_5000": 114.81815659406806,
+ "fid_real_other_5000": 3.5931801751056014,
+ "note": "5,000 training images (indices 10000-14999 of the train split) vs reference stats of train[:10000]"
+}

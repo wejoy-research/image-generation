@@ -1,0 +1,23 @@
+torch 2.5.1+cu121 True NVIDIA GeForce GTX 1080 Ti (6, 1)
+matmul ok -1122.9302978515625
+REVISION 6275b67a4db3ac96622405024e1b462075e2d57a
+
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]
+Fetching 8 files:  12%|█▎        | 1/8 [00:01<00:07,  1.00s/it]
+Fetching 8 files:  25%|██▌       | 2/8 [00:01<00:03,  1.53it/s]
+Fetching 8 files:  38%|███▊      | 3/8 [00:35<00:58, 11.70s/it]
+Fetching 8 files:  50%|█████     | 4/8 [00:59<00:59, 14.89s/it]
+Fetching 8 files:  62%|██████▎   | 5/8 [01:00<00:36, 12.14s/it]
+Fetching 8 files:  75%|███████▌  | 6/8 [01:01<00:20, 10.33s/it]
+Fetching 8 files:  88%|████████▊ | 7/8 [01:05<00:09,  9.37s/it]
+Fetching 8 files: 100%|██████████| 8/8 [01:06<00:00,  8.34s/it]
+Fetching 8 files: 100%|██████████| 8/8 [01:06<00:00,  8.34s/it]
+total 2698092
+drwxr-xr-x 2 USER lab      4096 Dec  8 21:47 .
+drwxr-xr-x 4 USER lab      4096 Dec  8 21:47 ..
+-rw-r--r-- 1 USER lab 459972588 Dec  8 21:47 train-00000-of-00006-79db0fe6de88169a.parquet
+-rw-r--r-- 1 USER lab 462585444 Dec  8 21:47 train-00001-of-00006-0f8d0d959cec8916.parquet
+-rw-r--r-- 1 USER lab 460763992 Dec  8 21:47 train-00002-of-00006-f24bdc31643a8cc9.parquet
+-rw-r--r-- 1 USER lab 457401941 Dec  8 21:47 train-00003-of-00006-95bad2a0b754bd1a.parquet
+-rw-r--r-- 1 USER lab 459443300 Dec  8 21:46 train-00004-of-00006-07aaca849f5cd66b.parquet
+-rw-r--r-- 1 USER lab 462648177 Dec  8 21:47 train-00005-of-00006-dafd16986a4296b9.parquet

@@ -1,0 +1,54 @@
+$ROOT/venv/lib/python3.10/site-packages/torch/nn/modules/transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+params 1.007232 M
+pshuf_s43 ep0 train 6.2034 val_nll 6.0984 acc 0.0051 14s
+pshuf_s43 ep1 train 5.9440 val_nll 5.7886 acc 0.0128 13s
+pshuf_s43 ep2 train 5.7209 val_nll 5.6669 acc 0.0167 13s
+pshuf_s43 ep3 train 5.6319 val_nll 5.5983 acc 0.0187 13s
+pshuf_s43 ep4 train 5.5752 val_nll 5.5551 acc 0.0199 13s
+pshuf_s43 ep5 train 5.5360 val_nll 5.5236 acc 0.0211 13s
+pshuf_s43 ep6 train 5.5048 val_nll 5.4973 acc 0.0227 13s
+pshuf_s43 ep7 train 5.4792 val_nll 5.4765 acc 0.0227 13s
+pshuf_s43 ep8 train 5.4586 val_nll 5.4608 acc 0.0233 13s
+pshuf_s43 ep9 train 5.4404 val_nll 5.4439 acc 0.0243 13s
+pshuf_s43 ep10 train 5.4243 val_nll 5.4307 acc 0.0252 13s
+pshuf_s43 ep11 train 5.4087 val_nll 5.4200 acc 0.0255 13s
+pshuf_s43 ep12 train 5.3948 val_nll 5.4064 acc 0.0260 13s
+pshuf_s43 ep13 train 5.3818 val_nll 5.3989 acc 0.0265 13s
+pshuf_s43 ep14 train 5.3691 val_nll 5.3856 acc 0.0267 13s
+pshuf_s43 ep15 train 5.3563 val_nll 5.3751 acc 0.0274 13s
+pshuf_s43 ep16 train 5.3429 val_nll 5.3619 acc 0.0275 13s
+pshuf_s43 ep17 train 5.3275 val_nll 5.3464 acc 0.0290 13s
+pshuf_s43 ep18 train 5.3127 val_nll 5.3338 acc 0.0291 13s
+pshuf_s43 ep19 train 5.2980 val_nll 5.3207 acc 0.0301 13s
+pshuf_s43 ep20 train 5.2840 val_nll 5.3052 acc 0.0304 13s
+pshuf_s43 ep21 train 5.2709 val_nll 5.2930 acc 0.0306 13s
+pshuf_s43 ep22 train 5.2588 val_nll 5.2819 acc 0.0310 13s
+pshuf_s43 ep23 train 5.2466 val_nll 5.2694 acc 0.0325 13s
+pshuf_s43 ep24 train 5.2352 val_nll 5.2597 acc 0.0330 13s
+pshuf_s43 ep25 train 5.2247 val_nll 5.2488 acc 0.0333 13s
+pshuf_s43 ep26 train 5.2157 val_nll 5.2402 acc 0.0336 13s
+pshuf_s43 ep27 train 5.2058 val_nll 5.2308 acc 0.0338 13s
+pshuf_s43 ep28 train 5.1975 val_nll 5.2230 acc 0.0338 13s
+pshuf_s43 ep29 train 5.1905 val_nll 5.2154 acc 0.0344 13s
+pshuf_s43 ep30 train 5.1838 val_nll 5.2096 acc 0.0350 13s
+pshuf_s43 ep31 train 5.1771 val_nll 5.2051 acc 0.0348 13s
+pshuf_s43 ep32 train 5.1713 val_nll 5.1993 acc 0.0349 13s
+pshuf_s43 ep33 train 5.1674 val_nll 5.1948 acc 0.0351 13s
+pshuf_s43 ep34 train 5.1630 val_nll 5.1928 acc 0.0349 13s
+pshuf_s43 ep35 train 5.1588 val_nll 5.1889 acc 0.0355 13s
+pshuf_s43 ep36 train 5.1554 val_nll 5.1866 acc 0.0357 13s
+pshuf_s43 ep37 train 5.1528 val_nll 5.1828 acc 0.0356 13s
+pshuf_s43 ep38 train 5.1494 val_nll 5.1812 acc 0.0358 13s
+pshuf_s43 ep39 train 5.1483 val_nll 5.1793 acc 0.0352 13s
+pshuf_s43 ep40 train 5.1456 val_nll 5.1781 acc 0.0357 13s
+pshuf_s43 ep41 train 5.1437 val_nll 5.1771 acc 0.0355 13s
+pshuf_s43 ep42 train 5.1435 val_nll 5.1765 acc 0.0356 13s
+pshuf_s43 ep43 train 5.1419 val_nll 5.1756 acc 0.0354 13s
+pshuf_s43 ep44 train 5.1414 val_nll 5.1750 acc 0.0356 13s
+pshuf_s43 ep45 train 5.1401 val_nll 5.1749 acc 0.0355 13s
+pshuf_s43 ep46 train 5.1396 val_nll 5.1746 acc 0.0357 13s
+pshuf_s43 ep47 train 5.1393 val_nll 5.1745 acc 0.0355 13s
+pshuf_s43 ep48 train 5.1393 val_nll 5.1745 acc 0.0356 13s
+pshuf_s43 ep49 train 5.1393 val_nll 5.1745 acc 0.0356 13s
+AR_DONE

@@ -1,0 +1,14 @@
+# CPU path (figsrc/reproduce.sh). Tested with: Python 3.14.6, numpy 2.5.2, matplotlib 3.11.1, pillow 12.3.0
+numpy
+matplotlib
+pillow
+
+# GPU path (code/server_src), not needed for figsrc/reproduce.sh. Versions stated in the paper's supplement: PyTorch 2.5.1 (CUDA 12.1),
+# transformers 4.46.3; the other versions were not recorded.
+# torch==2.5.1
+# transformers==4.46.3
+# open_clip_torch
+# pytorch-fid
+# pyarrow
+# pandas
+# scipy

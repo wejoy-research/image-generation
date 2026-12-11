@@ -1,0 +1,39 @@
+{
+ "source": "gpu-host logs/prep_eval.log (probe evaluated on VQ reconstructions of the 1000 real test images)",
+ "prevalence": {
+  "smile": 0.256,
+  "glasses": 0.048,
+  "hat": 0.037,
+  "beard": 0.072,
+  "blond": 0.094,
+  "male": 0.358,
+  "female": 0.634,
+  "necklace": 0.113,
+  "earrings": 0.047,
+  "tie": 0.154
+ },
+ "acc": {
+  "smile": 0.814,
+  "glasses": 0.972,
+  "hat": 0.968,
+  "beard": 0.947,
+  "blond": 0.951,
+  "male": 0.939,
+  "female": 0.936,
+  "necklace": 0.897,
+  "earrings": 0.953,
+  "tie": 0.873
+ },
+ "recall": {
+  "smile": 0.585,
+  "glasses": 0.547,
+  "hat": 0.435,
+  "beard": 0.493,
+  "blond": 0.6,
+  "male": 0.905,
+  "female": 0.96,
+  "necklace": 0.019,
+  "earrings": 0.0,
+  "tie": 0.313
+ }
+}

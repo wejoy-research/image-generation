@@ -1,0 +1,34 @@
+ep0 train_mse 0.1280 commit 0.0087 val_mse 0.0620 used 22/512 8s
+ep1 train_mse 0.0538 commit 0.0068 val_mse 0.0483 used 26/512 7s
+ep2 train_mse 0.0448 commit 0.0067 val_mse 0.0422 used 40/512 7s
+ep3 train_mse 0.0351 commit 0.0019 val_mse 0.0325 used 501/512 7s
+ep4 train_mse 0.0314 commit 0.0013 val_mse 0.0303 used 507/512 7s
+ep5 train_mse 0.0294 commit 0.0017 val_mse 0.0288 used 507/512 7s
+ep6 train_mse 0.0283 commit 0.0018 val_mse 0.0278 used 511/512 7s
+ep7 train_mse 0.0275 commit 0.0018 val_mse 0.0271 used 512/512 7s
+ep8 train_mse 0.0269 commit 0.0018 val_mse 0.0267 used 512/512 7s
+ep9 train_mse 0.0265 commit 0.0019 val_mse 0.0263 used 512/512 7s
+ep10 train_mse 0.0261 commit 0.0019 val_mse 0.0259 used 512/512 7s
+ep11 train_mse 0.0258 commit 0.0019 val_mse 0.0258 used 512/512 7s
+ep12 train_mse 0.0255 commit 0.0020 val_mse 0.0254 used 512/512 7s
+ep13 train_mse 0.0253 commit 0.0020 val_mse 0.0252 used 512/512 7s
+ep14 train_mse 0.0251 commit 0.0021 val_mse 0.0250 used 512/512 7s
+ep15 train_mse 0.0249 commit 0.0021 val_mse 0.0249 used 512/512 7s
+ep16 train_mse 0.0248 commit 0.0021 val_mse 0.0248 used 512/512 7s
+ep17 train_mse 0.0246 commit 0.0022 val_mse 0.0246 used 512/512 7s
+ep18 train_mse 0.0245 commit 0.0022 val_mse 0.0245 used 512/512 7s
+ep19 train_mse 0.0244 commit 0.0022 val_mse 0.0244 used 512/512 7s
+ep20 train_mse 0.0243 commit 0.0023 val_mse 0.0244 used 512/512 7s
+ep21 train_mse 0.0242 commit 0.0023 val_mse 0.0243 used 512/512 7s
+ep22 train_mse 0.0242 commit 0.0023 val_mse 0.0243 used 512/512 7s
+ep23 train_mse 0.0241 commit 0.0023 val_mse 0.0242 used 512/512 7s
+ep24 train_mse 0.0241 commit 0.0023 val_mse 0.0241 used 512/512 7s
+ep25 train_mse 0.0240 commit 0.0023 val_mse 0.0241 used 512/512 7s
+ep26 train_mse 0.0240 commit 0.0024 val_mse 0.0241 used 512/512 7s
+ep27 train_mse 0.0240 commit 0.0024 val_mse 0.0241 used 512/512 7s
+ep28 train_mse 0.0240 commit 0.0024 val_mse 0.0241 used 512/512 7s
+ep29 train_mse 0.0240 commit 0.0024 val_mse 0.0241 used 512/512 7s
+TOKENS_SAVED
+final usage 512 / 512
+TEST_MSE 0.024349315091967583
+VQ_DONE
